@@ -1,2 +1,3 @@
 #!/bin/bash
-ps -ef | grep ssh | grep -v grep
+ps -ef | grep "[s]sh"
+ps -ef | grep "[s]sh" | awk '{print $2}'
